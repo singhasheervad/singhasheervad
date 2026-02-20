@@ -13,8 +13,8 @@
 
 ## 🌍 About Me
 
-🎓 Graduate from **Amity University Lucknow Campus**  
-📍 Based in **Delhi, India**  
+🎓 Persuing B.Tech **DGI Greater Noida**  
+📍 Based in **Delhi-NCR, India**  
 💻 Passionate about building modern, scalable web applications  
 🎨 Strong interest in clean UI/UX & performance optimization  
 🚀 Currently exploring advanced full-stack architecture  
